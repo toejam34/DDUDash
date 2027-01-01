@@ -673,7 +673,7 @@ Item {
             }
 
             // =======================================================================
-            //  PAGE 2: live sensor figures, odometer, trip and tyres (Left / Right to switch)
+            //  PAGE 2: live sensor figures, odometer, trip and tyres (tap Down to switch)
             // =======================================================================
             Item {
                 anchors.fill: parent

@@ -10,11 +10,11 @@
 **  (Qt 5.12). Static artwork is pre-rendered by tools/make_assets.py;
 **  only quads and text move at run time.
 **
-**     Left / Right        change display page
+**     Down (tap)          change display page (switches on release)
+**     Down (Hold)         reset peak telemetry memory (no page change)
 **     Up                  open the settings menu
 **     Left / Right (menu)  move between settings
 **     Up / Down           change the selected value (hold to ramp, 250 RPM steps)
-**     Down (Hold)         reset peak telemetry memory
 **     EXIT row + Up       save to config path & close
 *****************************************************************************/
 import QtQuick 2.7
@@ -673,7 +673,7 @@ Item {
             }
 
             // =======================================================================
-            //  PAGE 2: live sensor figures, odometer, trip and tyres (Left / Right to switch)
+            //  PAGE 2: live sensor figures, odometer, trip and tyres (tap Down to switch)
             // =======================================================================
             Item {
                 anchors.fill: parent
@@ -1268,6 +1268,7 @@ Item {
         var u = dUp(), d = dDown(), l = dLeft(), r = dRight();
         var roseU = u && !pUp, roseD = d && !pDown;
         var roseL = l && !pLeft, roseR = r && !pRight;
+        var wasD = pDown;
         pUp = u; pDown = d; pLeft = l; pRight = r;      // first, as a change below can re-enter
 
         if (d) {
@@ -1277,11 +1278,13 @@ Item {
                 downHold = -1;            // once per press
             }
         } else {
+            // Down released: a short tap changes page; after a hold (downHold = -1,
+            // peaks already reset) it does nothing more
+            if (wasD && downHold > 0 && !menuOpen) page = 1 - page;
             downHold = 0;
         }
 
         if (!menuOpen) {
-            if (roseL || roseR) page = 1 - page;
             if (roseU) {
                 menuOpen = true;
                 if (root.d) { try { root.d.settings_on_offdata = 1; } catch (e) {} }

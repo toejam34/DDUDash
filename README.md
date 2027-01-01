@@ -44,9 +44,9 @@ Tyre readings need IC7 firmware 6.03 or later and a tyre pressure receiver.
 
 | Button | On the dash | In the settings menu |
 |:---:|---|---|
-| **◀ ▶** | Change page | Move between settings |
+| **◀ ▶** | Not used, as the IC7 uses these to switch screens | Move between settings |
 | **▲** | Open the settings menu | Raise the value (on EXIT & SAVE: save and close) |
-| **▼** | Hold for just over a second to reset the peaks | Lower the value |
+| **▼** | Tap to change page. Hold for just over a second to reset the peaks | Lower the value |
 
 ## First settings to check
 

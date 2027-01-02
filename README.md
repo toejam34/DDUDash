@@ -102,6 +102,10 @@ Settings are saved when you leave through **EXIT & SAVE**.
 
 </details>
 
+## Also here
+
+[RoundelDash](RoundelDash/README.md) is a separate dash with its own race car look and the same settings. It installs alongside this one.
+
 ## Credits
 
 - The fuel filter, FUEL HIGH, NIGHTLIGHT, V-SHIFT, tyre readings and live preview menu come from [Dustin's version](https://github.com/dustinsterk/DDUDash).

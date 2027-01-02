@@ -21,7 +21,7 @@ The gear sits in a number roundel. The tacho is a racing stripe that runs throug
 </tr>
 <tr>
 <td><img src="docs/menu.png" alt="Settings menu"><br><b>Settings</b><br>Every DDUDash setting, with a live preview.</td>
-<td><img src="docs/paint.png" alt="The dash in red, blue, grey and orange"><br><b>Your paint</b><br>Paint red, green and blue set the colour. Match it to your car.</td>
+<td><img src="docs/paint.png" alt="The dash in red, blue, green and orange"><br><b>Your paint</b><br>It starts in silver. Paint red, green and blue set the colour, so you can match your car.</td>
 </tr>
 </table>
 
@@ -48,7 +48,7 @@ The settings, ranges and starting values are the same as in [DDUDash](../README.
 
 | Setting | What it does | Range | Starts at |
 |---|---|---|---|
-| Paint red, green, blue | Colour of the dash. Bright colours are darkened so the readings stay clear | 0 to 255 each | 0, 90, 60 |
+| Paint red, green, blue | Colour of the dash. Bright colours are darkened so the readings stay clear | 0 to 255 each | 150, 155, 165 (silver) |
 | Roundel | Disc behind the gear. Auto is dark when the sidelights are on | Auto, Light, Dark | Auto |
 
 An oil pressure reading over 500 PSI is treated as no sensor and shown as `--`. To hide the row, set Oil press units to Off.

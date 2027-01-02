@@ -47,6 +47,11 @@ def over(colour, a):
     alpha = out
 
 
+# metallic sheen: a soft sky reflection along the top edge and a faint crease lower down
+u = y - 10 * np.sin(x / 800 * np.pi)                # both bow slightly, like a door skin
+fade = np.clip(1 - np.abs(x - 360) / 620, 0, 1)
+sheen = .34 * np.exp(-((u - 14) / 17) ** 2) + .10 * np.exp(-((u - 205) / 75) ** 2) + .13 * np.exp(-((u - 338) / 5) ** 2)
+over((236, 242, 250), sheen * fade)
 pin, gap, inner = track_mask(5), track_mask(3.4), track_mask(0)
 over((244, 234, 211), (pin - gap) * .55)           # pinstripe either side of the track
 over((0, 0, 0), inner * .58)                       # unlit track

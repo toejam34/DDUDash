@@ -125,9 +125,9 @@ Item {
     // =======================================================================
     //  SETTINGS
     // =======================================================================
-    property int  red:   0             // paint colour
-    property int  green: 90
-    property int  blue:  60
+    property int  red:   150           // paint colour (silver)
+    property int  green: 155
+    property int  blue:  165
     property int  rpmredline: 8750     // SHIFT RPM
     property int  rpmmax:     9000     // RPM LIMIT
     property int  rpmDamp:    3
@@ -171,7 +171,7 @@ Item {
     //  PAINT
     // =======================================================================
     readonly property color ivory:  "#f4ead3"
-    readonly property color faded:  "#b9c2ae"      // secondary text
+    readonly property color faded:  "#cfcec4"      // secondary text
     readonly property color ink:    "#12110e"
     readonly property color flagRed:    "#e2231a"
     readonly property color flagYellow: "#f5c518"
